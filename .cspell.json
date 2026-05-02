@@ -1,0 +1,50 @@
+{
+  "ignorePaths": [
+    // vscode拡張名, libの名前等固有名詞が多いファイルはspell check対象から除外
+    ".devcontainer/devcontainer.json",
+    ".devcontainer/Dockerfile",
+    ".golangci.yml",
+    "CLAUDE.md",
+    "dist",
+    "go.mod",
+    "go.sum",
+    "lefthook.yml"
+  ],
+  "words": [
+    "anthropics",
+    "azuretools",
+    "buildx",
+    "cnqoj",
+    "deadcode",
+    "devcontainers",
+    "foxundermoon",
+    "goarch",
+    "godotenv",
+    "gofumpt",
+    "golangci",
+    "gomod",
+    "goreleaser",
+    "govulncheck",
+    "incpatch",
+    "infow",
+    "interactor",
+    "joho",
+    "lefthook",
+    "malva",
+    "mohsen1",
+    "multierr",
+    "nolint",
+    "opencontainers",
+    "pkglogger",
+    "shellcheck",
+    "testutil",
+    "timonwong",
+    "tokane",
+    "trimpath",
+    "usecase",
+    "yzhang"
+  ],
+  "ignoreRegExpList": [
+    "[０-９Ａ-Ｚａ-ｚぁ-んァ-ヶ亜-熙纊-黑]+" // 日本語に対してspell checkが正常に機能しないのでcheck対象から除外
+  ]
+}
